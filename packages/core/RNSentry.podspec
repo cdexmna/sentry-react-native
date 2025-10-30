@@ -46,7 +46,11 @@ Pod::Spec.new do |s|
 
   s.compiler_flags = other_cflags
 
-  s.dependency 'Sentry/HybridSDK', '8.56.2'
+  # s.dependency 'Sentry/HybridSDK', '8.56.2'
+
+  s.subspec 'Sentry/HybridSDK' do |ss|
+      ss.source_files = 'sentry-cocoa/**/*'
+  end
 
   if defined? install_modules_dependencies
     # Default React Native dependencies for 0.71 and above (new and legacy architecture)
