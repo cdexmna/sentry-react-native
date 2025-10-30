@@ -1,0 +1,4 @@
+[submodule "sentry-cocoa"]
+	path = sentry-cocoa
+	url = git@github.com:cdexmna/sentry-cocoa.git
+	branch = hack/log_jserror
